@@ -2,7 +2,7 @@
 
 source ./common.sh
 
-VALIDATE
+check_root
 
 cp mongo.repo /etc/yum.repos.d/mongo.repo
 VALIDATE $? "Copying repo file"
